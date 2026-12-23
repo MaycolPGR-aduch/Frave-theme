@@ -5,7 +5,8 @@
  *
  * Arguments:
  * - context: 'header' (large screens, next to the search), 'menu' (mobile drawer, with a
- *            label), 'contact' (the contact page's channels) or 'footer' (on the dark footer).
+ *            label), 'contact' (the contact page's channels), 'enlaces' (the links page) or 'footer'
+ *            (on the dark footer).
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -16,7 +17,7 @@ $frave_profiles = frave_social_links();
 if ( ! $frave_profiles ) {
 	return;
 }
-$frave_context = in_array( $args['context'] ?? '', array( 'header', 'menu', 'contact', 'footer' ), true ) ? $args['context'] : 'footer';
+$frave_context = in_array( $args['context'] ?? '', array( 'header', 'menu', 'contact', 'footer', 'enlaces' ), true ) ? $args['context'] : 'footer';
 $frave_new_tab = __( '(se abre en una nueva pestaña)', 'frave' );
 ?>
 <div class="social-links social-links--<?php echo esc_attr( $frave_context ); ?>">

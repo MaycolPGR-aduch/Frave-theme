@@ -1,0 +1,179 @@
+{
+    "key": "group_frave_links",
+    "title": "Enlaces de la biografía",
+    "fields": [
+        {
+            "key": "field_group_frave_links_tab_0",
+            "label": "Botones de la semana",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_frave_links_heading",
+            "label": "Título de los botones",
+            "name": "frave_links_heading",
+            "type": "text",
+            "instructions": "Por ejemplo: Esta semana en Instagram.",
+            "required": 0,
+            "default_value": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_frave_links_item_1",
+            "label": "Botón 1",
+            "name": "frave_links_item_1",
+            "type": "link",
+            "instructions": "Pulsa «Seleccionar enlace», busca el artículo o la página y escribe el texto del botón. La imagen se pone sola. Si dejas los seis vacíos, salen los tres últimos artículos del blog.",
+            "required": 0,
+            "return_format": "array",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_frave_links_item_2",
+            "label": "Botón 2",
+            "name": "frave_links_item_2",
+            "type": "link",
+            "instructions": "",
+            "required": 0,
+            "return_format": "array",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_frave_links_item_3",
+            "label": "Botón 3",
+            "name": "frave_links_item_3",
+            "type": "link",
+            "instructions": "",
+            "required": 0,
+            "return_format": "array",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_frave_links_item_4",
+            "label": "Botón 4",
+            "name": "frave_links_item_4",
+            "type": "link",
+            "instructions": "",
+            "required": 0,
+            "return_format": "array",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_frave_links_item_5",
+            "label": "Botón 5",
+            "name": "frave_links_item_5",
+            "type": "link",
+            "instructions": "",
+            "required": 0,
+            "return_format": "array",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_frave_links_item_6",
+            "label": "Botón 6",
+            "name": "frave_links_item_6",
+            "type": "link",
+            "instructions": "",
+            "required": 0,
+            "return_format": "array",
+            "wrapper": {
+                "width": "50",
+                "class": "",
+                "id": ""
+            }
+        },
+        {
+            "key": "field_group_frave_links_tab_1",
+            "label": "Portada",
+            "name": "",
+            "type": "tab",
+            "instructions": "",
+            "required": 0,
+            "placement": "top",
+            "endpoint": 0
+        },
+        {
+            "key": "field_frave_links_title",
+            "label": "Título",
+            "name": "frave_links_title",
+            "type": "text",
+            "instructions": "Rodea con asteriscos las palabras que quieras resaltar en naranja.",
+            "required": 0,
+            "default_value": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "",
+            "maxlength": ""
+        },
+        {
+            "key": "field_frave_links_text",
+            "label": "Descripción",
+            "name": "frave_links_text",
+            "type": "textarea",
+            "instructions": "",
+            "required": 0,
+            "default_value": "",
+            "wrapper": {
+                "width": "",
+                "class": "",
+                "id": ""
+            },
+            "placeholder": "",
+            "maxlength": "",
+            "rows": 2,
+            "new_lines": ""
+        }
+    ],
+    "location": [
+        [
+            {
+                "param": "page_template",
+                "operator": "==",
+                "value": "page-templates/enlaces.php"
+            }
+        ]
+    ],
+    "menu_order": 0,
+    "position": "normal",
+    "style": "default",
+    "label_placement": "top",
+    "instruction_placement": "label",
+    "hide_on_screen": "",
+    "active": true,
+    "description": "Botones de frave.pe/enlaces, la página de la biografía de Instagram y TikTok.",
+    "show_in_rest": 0,
+    "modified": 1798070400
+}

@@ -211,6 +211,7 @@ Dos plantillas con los textos de la gerencia (`inc/company.php`), editables en l
 - **Experticia** (`page-templates/experticia.php`): hero con la **nube de palabras con la silueta del Perú**, asesoría técnica con destacados, «Cómo trabajamos» (pestañas en escritorio, acordeón en móvil; cada paso tiene su dirección, como `#paso-escuchamos`) y las industrias que atiende cada línea.
 - **La nube** es texto real generado por `python bin/nube-peru.py` en `assets/media/experticia/` (SVG y la lista para lectores de pantalla); para cambiar sus palabras, edita la lista del script y vuelve a ejecutarlo.
 - **Crear las páginas:** `wp eval-file RUTA/bin/crear-paginas-empresa.php`. Si ya existe una página Nosotros con la plantilla por defecto, le asigna la nueva; lo escrito en el editor se muestra antes del cierre.
+- **Enlaces** (`page-templates/enlaces.php`, `inc/links-page.php`): la página del enlace de la biografía de Instagram y TikTok, con su propia cabecera y pie. Sus botones se cambian en la página (ACF) y el plugin mide visitas y toques por red.
 - El menú automático añade Nosotros y Experticia cuando están publicadas; la portada enlaza Experticia desde «Razones para elegirnos» y «Cómo trabajamos».
 
 ## Desarrollo de assets

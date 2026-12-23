@@ -45,6 +45,10 @@ function frave_seo_entries(): array {
 		'page:nosotros'                                => array( 'title' => __( 'Nosotros: proveedor de fragancias y sabores en Perú', 'frave' ) ),
 		'page:servicios'                               => array( 'title' => __( 'Asesoría y desarrollo de fragancias y sabores', 'frave' ) ),
 		'page:contacto'                                => array( 'title' => __( 'Contacto: cotiza fragancias, sabores y envases', 'frave' ) ),
+		'page:enlaces'                                 => array(
+			'title'       => __( 'Enlaces de Frave: catálogo, guías y WhatsApp', 'frave' ),
+			'description' => __( 'Todo lo de Frave en un solo lugar: fragancias, sabores y envases, colecciones, guías para tu producto y cotización por WhatsApp.', 'frave' ),
+		),
 		'page:preguntas-frecuentes'                    => array( 'title' => __( 'Preguntas frecuentes sobre fragancias y sabores', 'frave' ) ),
 		'page:fragancias/familias-olfativas'           => array( 'title' => __( 'Familias olfativas: guía para elegir una fragancia', 'frave' ) ),
 		'page:fragancias/piramide-olfativa'            => array( 'title' => __( 'Pirámide olfativa: notas de salida, corazón y fondo', 'frave' ) ),

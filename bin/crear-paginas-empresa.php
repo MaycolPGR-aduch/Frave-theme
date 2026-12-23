@@ -1,6 +1,7 @@
 <?php
 /**
- * Company pages: /nosotros/ (template "Nosotros") and /servicios/ (template "Servicios").
+ * Company pages: /nosotros/ (template "Nosotros"), /servicios/ (template "Servicios") and
+ * /enlaces/ (template "Enlaces", the link in the bio of the social profiles).
  * A page still called Experticia (its name until October 2026) is renamed to Servicios;
  * the theme redirects /experticia/ to it.
  * Their copy comes from the theme (inc/company.php) until it is edited in ACF.
@@ -19,6 +20,7 @@ if ( ! defined( 'WP_CLI' ) || ! WP_CLI ) {
 $frave_company_pages = array(
 	'nosotros'  => array( 'Nosotros', 'page-templates/nosotros.php' ),
 	'servicios' => array( 'Servicios', 'page-templates/experticia.php' ),
+	'enlaces'   => array( 'Enlaces', 'page-templates/enlaces.php' ),
 );
 
 $frave_old_page = get_page_by_path( 'experticia' );
